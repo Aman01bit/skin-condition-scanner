@@ -1,0 +1,91 @@
+/* Welcome Page Styling */
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+.welcome-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  padding-top: 60px;
+  height: 100vh;
+  text-align: center;
+  color: #ffffff;
+  background: linear-gradient(to right, #0093E9, #80D0C7);
+  background-size: 400% 400%;
+  animation: auroraShift 15s ease infinite;
+  overflow: hidden;
+  position: relative;
+}
+
+@keyframes auroraShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Fade-in Animation */
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 0.8s ease forwards;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.welcome-container h1 {
+  font-family: 'Lato', cursive;
+  font-size: 72px;
+  font-weight: 400;
+  color: #ffffff;
+  /* text-shadow: 0 4px 20px rgba(0, 0, 0, 0.6), 0 0 15px rgba(173, 216, 230, 0.7); */
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+  white-space: nowrap;
+  overflow: hidden;
+  border-right: 2px solid rgba(255, 255, 255, 0.75);
+}
+
+.instruction-title, .instruction-list, .privacy-note {
+  font-family: 'Lato', serif;
+  font-size: 28px;
+  color: #ffffff;
+  /* text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5); */
+}
+
+.instruction-list li {
+  font-size: 24px;
+  line-height: 1.8;
+}
+
+/* Proceed Button Styling */
+.proceed-button {
+  padding: 16px 36px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #fff;
+  background: #ff6347 ;
+  background-size: 300% 300%;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  /* box-shadow: 0 4px 15px rgb(231, 45, 45); */
+  transition: background-position 0.5s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.proceed-button:hover {
+  background-position: 100% 0;
+  transform: scale(1.1);
+  background: #ff4500;
+  box-shadow: 0 6px 25px rgb(220, 31, 31);
+}

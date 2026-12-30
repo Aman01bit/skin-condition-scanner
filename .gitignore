@@ -1,0 +1,7 @@
+frontend/node_modules/
+venv/
+
+backend/app/static/*.png
+__pycache__/
+backend/app/static/*.jpg
+backend/app/static/*.jpeg

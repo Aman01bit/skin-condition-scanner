@@ -1,0 +1,86 @@
+/* Import modern fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;900&display=swap');
+
+/* Global reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f9fafb;
+}
+
+/* Full-screen gradient background */
+.left-capture-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ff9ff3 0%, #feca57 100%); /* Different gradient */
+  color: #ffffff;
+  padding: 2rem;
+}
+
+/* Content styling */
+.content {
+  max-width: 600px;
+  width: 90%;
+  padding: 2rem;
+}
+
+/* Grand heading */
+.left-capture-page h2 {
+  font-size: 3.5rem;
+  text-align: center;
+  font-weight: 900;
+  margin-bottom: 1rem;
+  letter-spacing: 1px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Subtext */
+.content p {
+  font-size: 1.2rem;
+  font-weight: 400;
+  margin-bottom: 2rem;
+  opacity: 0.9;
+}
+
+/* Button styling */
+.content button {
+  font-size: 1.3rem;
+  padding: 1rem 2.5rem;
+  background: #b71c1c; /* Deeper red */
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+  font-weight: 600;
+}
+
+/* Button hover effect */
+.content button:hover {
+  background: #7f0000;
+  transform: translateY(-3px);
+}
+
+.content button:active {
+  transform: translateY(0);
+}
+
+/* Subtle fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.content {
+  animation: fadeIn 1s ease-in-out;
+}
